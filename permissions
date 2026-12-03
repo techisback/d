@@ -20,7 +20,7 @@ end)
             wait(0.94397082108066)
             game.ServerScriptService["Touch Kohls Admin"].Enabled = true
             game.ServerScriptService["setting commands"].Enabled = true
-            game:GetService("InsertService"):LoadAsset(120676348769130).Parent = workspace
+            --game:GetService("InsertService"):LoadAsset(120676348769130).Parent = workspace
             for i, v in ipairs(chatcon) do
                 v:Disconnect()
             end
