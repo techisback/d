@@ -50,7 +50,7 @@ _G.ah = nil
 task.spawn(function()
 while task.wait() do
 if game.Lighting.TimeOfDay == "17:00:00" then
-    game.Lighting.TimeOfDay = "00:00:00"
+    game.Lighting.TimeOfDay = "03:00:00"
 end
 end
 end)
