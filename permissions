@@ -16,4 +16,6 @@ end
 _G.filtermode = true
 _G.ah = nil
 
+_G.shutdowntimer = false
+
 --
